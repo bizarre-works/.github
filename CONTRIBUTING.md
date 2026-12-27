@@ -1,6 +1,6 @@
 # Contributing
 
-Repositories in the `alkimiya-works` organization use a simplified Gitflow model. The model keeps release history linear and auditable while allowing lightweight maintenance work to move quickly.
+Repositories in the `bizarre-works` organization use a simplified Gitflow model. The model keeps release history linear and auditable while allowing lightweight maintenance work to move quickly.
 
 ## Language Policy
 
