@@ -1,6 +1,6 @@
 # Release and Versioning Process
 
-This document defines how repositories in the `alkimiya-works` organization version, verify, publish, and retire software releases—including native binaries/plugins, game mods, archives, libraries, and CLI tools.
+This document defines how repositories in the `bizarre-works` organization version, verify, publish, and retire software releases—including native binaries/plugins, game mods, archives, libraries, and CLI tools.
 
 The key words **MUST**, **MUST NOT**, **SHOULD**, **SHOULD NOT**, and **MAY** are interpreted as described in [BCP 14](https://www.rfc-editor.org/info/bcp14) when capitalized.
 
