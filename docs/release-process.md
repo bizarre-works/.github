@@ -12,6 +12,7 @@ Every published release **MUST**:
 
 1. **Originate from validated `main`** fast-forward promoted from `dev` under [`CONTRIBUTING.md`](../CONTRIBUTING.md).
 2. **Use Semantic Versioning 2.0.0** (`vMAJOR.MINOR.PATCH`, with native prerelease identifiers such as `v0.1.3-poc1`, `v0.2.0-alpha.1`, `v1.0.0-rc.1`).
+   A repository that releases several independent units **MAY** put the name of the unit in front of the version in its tags, for example `<unit>-vMAJOR.MINOR.PATCH`. Each unit then has its own sequence of versions, and every rule of this document applies to each unit separately.
 3. **Record the immutable source commit SHA** used to produce the release.
 4. **Preserve immutability:** published Git tags, version numbers, and downloadable release assets **MUST NOT** be moved, overwritten, or reused for different bytes.
 5. **Publish verifiable artifact identities:** every distributed binary or archive **MUST** include a published cryptographic checksum (`SHA-256`).
